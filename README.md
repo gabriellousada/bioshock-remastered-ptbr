@@ -1,4 +1,4 @@
-# BioShock Remastered — Tradução para Português Brasileiro (pt-BR)
+# BioShock Remastered/Legacy — Tradução para Português Brasileiro (pt-BR)
 
 Tradução completa de **BioShock Remastered** (PC — Steam / Epic / GOG) para **Português Brasileiro (`pt-BR`)**, mantendo a **dublagem original em inglês** intacta.
 
